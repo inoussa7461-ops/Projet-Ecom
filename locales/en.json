@@ -1,0 +1,373 @@
+
+{
+  "header": {
+    "sellOn": "Sell on BBKshop",
+    "help": "Help & Contact",
+    "searchPlaceholder": "Search for a product, brand, or category...",
+    "searchButton": "Search",
+    "cartLabel": "Cart",
+    "categories": "Categories",
+    "newArrivals": "New Arrivals",
+    "bestSellers": "Best Sellers",
+    "promotions": "Promotions",
+    "account": {
+      "myAccount": "My Account",
+      "hello": "Hello, {{name}}",
+      "myDashboard": "My Dashboard",
+      "logout": "Logout",
+      "adminMode": "Admin Mode"
+    },
+    "newArrivalsDropdown": {
+        "viewAll": "View All",
+        "women": "Women's Fashion",
+        "men": "Men's Fashion",
+        "kids": "Kids"
+    },
+    "profileAction": "Profile page coming soon!",
+    "voiceAssistant": "Voice Assistant"
+  },
+  "footer": {
+    "slogan": "Your style, our passion.",
+    "customerService": "Customer Service",
+    "helpAndFaq": "Help & FAQ",
+    "trackOrder": "Track My Order",
+    "returns": "Returns & Exchanges",
+    "contactUs": "Contact Us",
+    "about": "About Us",
+    "ourStory": "Our Story",
+    "careers": "Careers",
+    "press": "Press",
+    "sustainability": "Sustainability",
+    "legal": "Legal",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "imprint": "Imprint",
+    "followUs": "Follow Us",
+    "copyright": "© {{year}} BBKshop. All rights reserved.",
+    "linkAction": "This page is under construction. Check back soon!",
+    "adminLogin": "Admin Area",
+    "paymentMethods": "Accepted Payment Methods"
+  },
+  "product": {
+    "reviews": "({{count}} reviews)",
+    "addToCart": "Add to cart",
+    "viewDetailsFor": "View details for {{name}}",
+    "promo": "SALE",
+    "viewImage": "View image {{index}}",
+    "imageAlt": "View {{index}} of {{name}}",
+    "close": "Close"
+  },
+  "cart": {
+    "title": "My Cart",
+    "empty": "Your cart is empty.",
+    "emptySuggestion": "Explore our collections to find your happiness!",
+    "continueShopping": "Continue Shopping",
+    "remove": "Remove",
+    "total": "Total",
+    "checkout": "Proceed to Checkout",
+    "toContinue": "To continue shopping",
+    "exploreProducts": "Explore Products",
+    "viewPromotions": "View Promotions"
+  },
+  "filterBar": {
+    "category": "Category:",
+    "sortBy": "Sort by:",
+    "relevance": "Relevance",
+    "rating": "Top rated",
+    "priceAsc": "Price: low to high",
+    "priceDesc": "Price: high to low",
+    "reset": "Reset filters"
+  },
+  "productGrid": {
+    "noProducts": "No products found",
+    "noProductsSuggestion": "Try changing your filters or using our voice assistant."
+  },
+  "testimonials": {
+    "title": "What our customers say",
+    "subtitle": "Your satisfaction is our greatest reward."
+  },
+  "bestSellers": {
+    "viewProduct": "View Product",
+    "verifiedCustomer": "Verified Customer"
+  },
+  "pageBanner": {
+    "backToShop": "&larr; Back to shop",
+    "promotionsTitle": "Our Promotions",
+    "bestSellersTitle": "Our Best Sellers"
+  },
+  "notifications": {
+    "productAddedCart": "{{name}} has been added to the cart!",
+    "welcome": "Welcome, {{name}}!",
+    "signupSuccess": "Signup successful! Welcome, {{name}}.",
+    "signupSuccessPleaseLogin": "Signup successful! Please log in now.",
+    "emailExists": "An account with this email already exists.",
+    "loginFailed": "Incorrect email or password.",
+    "goodbye": "See you soon, {{name}}!",
+    "productUpdated": "Product '{{name}}' updated.",
+    "productAdded": "Product '{{name}}' added successfully.",
+    "productDeleted": "Product '{{name}}' deleted.",
+    "orderUpdated": "Order {{id}} status updated.",
+    "profileUpdated": "Your profile has been updated successfully!",
+    "pageNames": {
+      "home": "Home",
+      "admin_dashboard": "Admin Dashboard",
+      "client_dashboard": "Dashboard",
+      "promotions": "Promotions",
+      "bestsellers": "Best Sellers"
+    }
+  },
+  "sortOrders": {
+    "price_asc": "Price: low to high",
+    "price_desc": "Price: high to low",
+    "rating_desc": "Top rated"
+  },
+  "authModal": {
+    "loginTitle": "Login",
+    "loginTitleOwner": "Admin Login",
+    "signupTitle": "Create Account",
+    "signupTitleOwner": "Admin Registration",
+    "loginSub": "Glad to see you again!",
+    "loginSubOwner": "Access the management area.",
+    "signupSub": "Join us today.",
+    "signupSubOwner": "Create an owner account to manage the shop.",
+    "client": "Customer",
+    "owner": "Owner",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Your name",
+    "email": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "password": "Password",
+    "passwordPlaceholder": "********",
+    "error": "Please fill in all fields.",
+    "loginButton": "Log In",
+    "signupButton": "Sign Up",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signupNow": "Sign up",
+    "loginNow": "Log in",
+    "imageAlt": "Fashion model wearing clothes",
+    "forgotPassword": "Forgot password?",
+    "forgotPasswordAction": "Password reset functionality is not yet implemented. Please contact support.",
+    "rememberMe": "Remember me",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password"
+  },
+  "payment": {
+    "selectMethod": "Choose your payment method",
+    "creditCard": "Credit Card",
+    "mobileMoney": "Mobile Money",
+    "bankTransfer": "Bank Transfer",
+    "paypal": "PayPal",
+    "cardTitle": "Card Payment",
+    "shippingAddress": "Shipping Address",
+    "fullName": "Full Name",
+    "address": "Address",
+    "city": "City",
+    "zip": "ZIP Code",
+    "paymentInfo": "Payment Information",
+    "cardNumber": "Card Number",
+    "cardNumberHint": "16 digits.",
+    "expiry": "MM/YY",
+    "expiryHint": "Format MM/YY.",
+    "cvc": "CVC",
+    "cvcHint": "3 or 4 digits.",
+    "error": "Please fill in all fields.",
+    "cardNumberError": "Please enter a valid card number (16 digits).",
+    "expiryError": "Please enter a valid, non-expired expiration date (MM/YY).",
+    "cvcError": "Please enter a valid CVC (3 or 4 digits).",
+    "emailError": "Please enter a valid email address.",
+    "passwordError": "Password is required.",
+    "processing": "Processing...",
+    "pay": "Pay {{amount}}",
+    "momoTitle": "Mobile Money Payment",
+    "momoSub": "Please enter your number to receive a payment request.",
+    "phone": "Phone Number",
+    "phonePlaceholder": "e.g. 555 123 4567",
+    "phoneHint": "Example: +1 555 123 4567",
+    "phoneError": "Please enter a valid phone number.",
+    "momoProcessing": "Sending request...",
+    "transferTitle": "Bank Transfer Payment",
+    "transferSub": "Please transfer the total amount to the account below.",
+    "accountDetails": "Account Details",
+    "beneficiary": "Beneficiary",
+    "iban": "IBAN",
+    "swift": "BIC/SWIFT",
+    "bank": "Bank",
+    "amountToTransfer": "Amount to transfer",
+    "reference": "Reference",
+    "referenceValue": "Order-{{timestamp}}",
+    "copyReference": "Copy reference",
+    "copied": "Copied!",
+    "transferNotice": "Your order will be processed upon receipt of funds. This may take 1-2 business days.",
+    "confirmAndFinalize": "Confirm and Finalize Order",
+    "holderName": "Account Holder Name",
+    "transactionRef": "Transaction Reference",
+    "holderNameError": "Name is required.",
+    "transactionRefError": "Reference is required.",
+    "paypalTitle": "Login to PayPal",
+    "paypalSub": "Please log in to finalize your payment.",
+    "email": "Email",
+    "password": "Password",
+    "loginAndPay": "Log In and Pay",
+    "orderConfirmTitle": "Thank you for your order!",
+    "orderConfirmSub": "Your order has been successfully confirmed.",
+    "orderNumber": "Order Number",
+    "date": "Date",
+    "total": "Total",
+    "emailNotice": "A confirmation email will be sent to you shortly with your order details.",
+    "continueShopping": "Continue Shopping"
+  },
+  "hero": {
+    "title": "STYLE THAT SPEAKS TO YOU",
+    "subtitle": "Discover the latest trends and express your unique personality through our exclusive collections.",
+    "button": "Explore the collection"
+  },
+  "promo": {
+    "women": "Women's Fashion",
+    "men": "Men's Fashion",
+    "accessories": "Accessories"
+  },
+  "home": {
+    "ourProducts": "Our Products",
+    "ourProductsSub": "Browse our carefully curated selection to find the pieces that suit you."
+  },
+  "dashboard": {
+    "title": "My Dashboard",
+    "welcome": "Welcome, {{name}}",
+    "menu": {
+      "orders": "My Orders",
+      "profile": "My Profile",
+      "backToShop": "Back to Shop",
+      "logout": "Logout"
+    },
+    "orders": {
+      "title": "Order History",
+      "noOrders": "You haven't placed any orders yet.",
+      "orderId": "Order #",
+      "date": "Date",
+      "total": "Total",
+      "status": "Status",
+      "items": "Items",
+      "quantity": "Quantity"
+    },
+    "profile": {
+      "title": "My Profile",
+      "editingTitle": "Edit My Profile",
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "avatarUrl": "Avatar URL",
+      "avatarUrlPlaceholder": "https://example.com/image.png",
+      "edit": "Edit Profile",
+      "save": "Save Changes",
+      "cancel": "Cancel"
+    },
+    "status": {
+      "Delivered": "Delivered",
+      "Shipped": "Shipped",
+      "Processing": "Processing",
+      "Cancelled": "Cancelled"
+    }
+  },
+  "ownerDashboard": {
+    "title": "Admin Dashboard",
+    "welcome": "Welcome, {{name}}",
+    "menu": {
+      "overview": "Overview",
+      "orders": "Orders",
+      "products": "Products",
+      "customers": "Customers",
+      "backToShop": "Back to Shop",
+      "logout": "Logout"
+    },
+    "overview": {
+      "title": "Sales Overview",
+      "totalRevenue": "Total Revenue",
+      "totalOrders": "Total Orders",
+      "totalProducts": "Products",
+      "totalCustomers": "Customers"
+    },
+    "orders": {
+      "title": "Order Management",
+      "orderId": "Order ID",
+      "customer": "Customer",
+      "date": "Date",
+      "total": "Total",
+      "status": "Status",
+      "noOrders": "No orders to display."
+    },
+    "products": {
+      "title": "Product Management",
+      "addProduct": "Add Product",
+      "product": "Product",
+      "category": "Category",
+      "price": "Price",
+      "stock": "Stock",
+      "actions": "Actions",
+      "edit": "Edit",
+      "delete": "Delete",
+      "deleteModalTitle": "Confirm Deletion",
+      "deleteModalMessage": "Are you sure you want to remove \"{{name}}\" from the list? The product will be archived and will no longer be visible to customers.",
+      "deleteModalConfirm": "Delete",
+      "deleteModalCancel": "Cancel"
+    },
+    "customers": {
+      "title": "Customer Management",
+      "customer": "Customer",
+      "email": "Email",
+      "role": "Role",
+      "noCustomers": "No customers to display."
+    },
+    "editModal": {
+      "editTitle": "Edit Product",
+      "addTitle": "Add Product",
+      "productName": "Product Name (FR)",
+      "productNameEn": "Product Name (EN)",
+      "price": "Price (in EUR)",
+      "salePrice": "Sale Price (in EUR, optional)",
+      "stock": "Quantity in stock",
+      "category": "Category",
+      "description": "Description (FR)",
+      "descriptionEn": "Description (EN)",
+      "imageUrl": "Image URL",
+      "save": "Save",
+      "cancel": "Cancel"
+    }
+  },
+  "categories": {
+    "Hauts": "Tops",
+    "Pantalons": "Pants",
+    "Robes": "Dresses",
+    "Vestes": "Jackets",
+    "Chaussures": "Shoes",
+    "Pulls": "Sweaters",
+    "Chemises": "Shirts",
+    "Shorts": "Shorts",
+    "Jupes": "Skirts",
+    "Manteaux": "Coats",
+    "Costumes": "Suits",
+    "Accessoires": "Accessories",
+    "Mode Femme": "Women's Fashion",
+    "Mode Homme": "Men's Fashion",
+    "Toutes": "All Categories"
+  },
+  "voice": {
+    "listening": "Click the mic to speak.",
+    "start_listening_label": "Start listening",
+    "error": {
+      "permissionDenied": "Microphone access is denied. Please enable it in your browser settings by clicking the lock icon in the address bar.",
+      "generic": "An error occurred. Please try again.",
+      "unsupported": "Your browser does not support voice recognition."
+    },
+    "answers": {
+      "price": "The price of {{name}} is {{price}}.",
+      "description": "Regarding {{name}}: {{description}}",
+      "stock": "{{name}} is in stock.",
+      "stock_out": "Sorry, {{name}} is currently out of stock.",
+      "sale_status_on": "Yes, {{name}} is currently on sale.",
+      "sale_status_off": "No, {{name}} is not on sale right now.",
+      "productNotFound": "Sorry, I couldn't find a product named {{name}}."
+    },
+    "apiError": "Sorry, I'm having trouble understanding. Could you please try again?",
+    "apiKeyMissing": "The API key for the assistant is not configured. Please contact technical support."
+  }
+}

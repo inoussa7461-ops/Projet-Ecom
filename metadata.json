@@ -1,0 +1,8 @@
+{
+  "name": "BBKshop - Boutique en Ligne",
+  "description": "Une boutique en ligne moderne inspirée d'Alibaba pour l'achat de vêtements, maintenant avec un assistant vocal.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}

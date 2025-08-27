@@ -1,0 +1,373 @@
+
+{
+  "header": {
+    "sellOn": "Vendre sur BBKshop",
+    "help": "Aide & Contact",
+    "searchPlaceholder": "Rechercher un produit, une marque, une catégorie...",
+    "searchButton": "Rechercher",
+    "cartLabel": "Panier",
+    "categories": "Catégories",
+    "newArrivals": "Nouveautés",
+    "bestSellers": "Meilleures ventes",
+    "promotions": "Promotions",
+    "account": {
+      "myAccount": "Mon Compte",
+      "hello": "Bonjour, {{name}}",
+      "myDashboard": "Mon Tableau de Bord",
+      "logout": "Déconnexion",
+      "adminMode": "Mode Admin"
+    },
+    "newArrivalsDropdown": {
+        "viewAll": "Voir tout",
+        "women": "Mode Femme",
+        "men": "Mode Homme",
+        "kids": "Enfants"
+    },
+    "profileAction": "Page de profil bientôt disponible !",
+    "voiceAssistant": "Assistant Vocal"
+  },
+  "footer": {
+    "slogan": "Votre style, notre passion.",
+    "customerService": "Service Client",
+    "helpAndFaq": "Aide & FAQ",
+    "trackOrder": "Suivre ma commande",
+    "returns": "Retours & Échanges",
+    "contactUs": "Nous contacter",
+    "about": "À propos",
+    "ourStory": "Notre histoire",
+    "careers": "Carrières",
+    "press": "Presse",
+    "sustainability": "Durabilité",
+    "legal": "Mentions Légales",
+    "terms": "Conditions Générales",
+    "privacy": "Politique de confidentialité",
+    "imprint": "Impressum",
+    "followUs": "Suivez-nous",
+    "copyright": "© {{year}} BBKshop. Tous droits réservés.",
+    "linkAction": "Cette page est en construction. Revenez bientôt !",
+    "adminLogin": "Espace Administrateur",
+    "paymentMethods": "Moyens de paiement acceptés"
+  },
+  "product": {
+    "reviews": "({{count}} avis)",
+    "addToCart": "Ajouter au panier",
+    "viewDetailsFor": "Voir les détails pour {{name}}",
+    "promo": "PROMO",
+    "viewImage": "Voir l'image {{index}}",
+    "imageAlt": "Vue {{index}} de {{name}}",
+    "close": "Fermer"
+  },
+  "cart": {
+    "title": "Mon Panier",
+    "empty": "Votre panier est vide.",
+    "emptySuggestion": "Explorez nos collections pour trouver votre bonheur !",
+    "continueShopping": "Continuer mes achats",
+    "remove": "Retirer",
+    "total": "Total",
+    "checkout": "Passer à la caisse",
+    "toContinue": "Pour continuer vos achats",
+    "exploreProducts": "Explorer les produits",
+    "viewPromotions": "Voir les promotions"
+  },
+  "filterBar": {
+    "category": "Catégorie :",
+    "sortBy": "Trier par :",
+    "relevance": "Pertinence",
+    "rating": "Mieux notés",
+    "priceAsc": "Prix : croissant",
+    "priceDesc": "Prix : décroissant",
+    "reset": "Réinitialiser les filtres"
+  },
+  "productGrid": {
+    "noProducts": "Aucun produit trouvé",
+    "noProductsSuggestion": "Essayez de modifier vos filtres ou d'utiliser notre assistant vocal."
+  },
+  "testimonials": {
+    "title": "Ce que disent nos clients",
+    "subtitle": "Votre satisfaction est notre plus grande récompense."
+  },
+  "bestSellers": {
+    "viewProduct": "Voir le produit",
+    "verifiedCustomer": "Client vérifié"
+  },
+  "pageBanner": {
+    "backToShop": "&larr; Retour à la boutique",
+    "promotionsTitle": "Nos Promotions",
+    "bestSellersTitle": "Nos Meilleures Ventes"
+  },
+  "notifications": {
+    "productAddedCart": "{{name}} a été ajouté au panier !",
+    "welcome": "Bienvenue, {{name}} !",
+    "signupSuccess": "Inscription réussie ! Bienvenue, {{name}}.",
+    "signupSuccessPleaseLogin": "Inscription réussie ! Veuillez vous connecter maintenant.",
+    "emailExists": "Un compte avec cet e-mail existe déjà.",
+    "loginFailed": "E-mail ou mot de passe incorrect.",
+    "goodbye": "À bientôt, {{name}} !",
+    "productUpdated": "Produit '{{name}}' mis à jour.",
+    "productAdded": "Produit '{{name}}' ajouté avec succès.",
+    "productDeleted": "Produit '{{name}}' supprimé.",
+    "orderUpdated": "Statut de la commande {{id}} mis à jour.",
+    "profileUpdated": "Votre profil a été mis à jour avec succès !",
+    "pageNames": {
+      "home": "Accueil",
+      "admin_dashboard": "Tableau de Bord Admin",
+      "client_dashboard": "Tableau de Bord",
+      "promotions": "Promotions",
+      "bestsellers": "Meilleures Ventes"
+    }
+  },
+  "sortOrders": {
+    "price_asc": "Prix : croissant",
+    "price_desc": "Prix : décroissant",
+    "rating_desc": "Mieux notés"
+  },
+  "authModal": {
+    "loginTitle": "Connexion",
+    "loginTitleOwner": "Connexion Admin",
+    "signupTitle": "Créer un Compte",
+    "signupTitleOwner": "Inscription Admin",
+    "loginSub": "Heureux de vous revoir !",
+    "loginSubOwner": "Accès à l'espace de gestion.",
+    "signupSub": "Rejoignez-nous aujourd'hui.",
+    "signupSubOwner": "Créer un compte propriétaire pour gérer la boutique.",
+    "client": "Client",
+    "owner": "Propriétaire",
+    "fullName": "Nom complet",
+    "fullNamePlaceholder": "Votre nom",
+    "email": "Adresse e-mail",
+    "emailPlaceholder": "vous@exemple.com",
+    "password": "Mot de passe",
+    "passwordPlaceholder": "********",
+    "error": "Veuillez remplir tous les champs.",
+    "loginButton": "Se connecter",
+    "signupButton": "S'inscrire",
+    "noAccount": "Pas de compte ?",
+    "hasAccount": "Déjà un compte ?",
+    "signupNow": "Inscrivez-vous",
+    "loginNow": "Connectez-vous",
+    "imageAlt": "Mannequin portant des vêtements",
+    "forgotPassword": "Mot de passe oublié ?",
+    "forgotPasswordAction": "La fonctionnalité de réinitialisation du mot de passe n'est pas encore implémentée. Veuillez contacter le support.",
+    "rememberMe": "Se souvenir de moi",
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe"
+  },
+  "payment": {
+    "selectMethod": "Choisissez votre méthode de paiement",
+    "creditCard": "Carte de crédit",
+    "mobileMoney": "Mobile Money",
+    "bankTransfer": "Virement bancaire",
+    "paypal": "PayPal",
+    "cardTitle": "Paiement par Carte",
+    "shippingAddress": "Adresse de livraison",
+    "fullName": "Nom complet",
+    "address": "Adresse",
+    "city": "Ville",
+    "zip": "Code Postal",
+    "paymentInfo": "Informations de paiement",
+    "cardNumber": "Numéro de carte",
+    "cardNumberHint": "16 chiffres.",
+    "expiry": "MM/AA",
+    "expiryHint": "Format MM/AA.",
+    "cvc": "CVC",
+    "cvcHint": "3 ou 4 chiffres.",
+    "error": "Veuillez remplir tous les champs.",
+    "cardNumberError": "Veuillez saisir un numéro de carte valide (16 chiffres).",
+    "expiryError": "Veuillez saisir une date d'expiration valide et non expirée (MM/AA).",
+    "cvcError": "Veuillez saisir un CVC valide (3 ou 4 chiffres).",
+    "emailError": "Veuillez saisir une adresse e-mail valide.",
+    "passwordError": "Le mot de passe est requis.",
+    "processing": "Traitement en cours...",
+    "pay": "Payer {{amount}}",
+    "momoTitle": "Paiement par Mobile Money",
+    "momoSub": "Veuillez entrer votre numéro pour recevoir une demande de paiement.",
+    "phone": "Numéro de téléphone",
+    "phonePlaceholder": "Ex : 7X XXX XX XX",
+    "phoneHint": "Exemple : +221 7X XXX XX XX",
+    "phoneError": "Veuillez saisir un numéro de téléphone valide.",
+    "momoProcessing": "Envoi de la demande...",
+    "transferTitle": "Paiement par Virement Bancaire",
+    "transferSub": "Veuillez virer le montant total sur le compte ci-dessous.",
+    "accountDetails": "Détails du compte",
+    "beneficiary": "Bénéficiaire",
+    "iban": "IBAN",
+    "swift": "BIC/SWIFT",
+    "bank": "Banque",
+    "amountToTransfer": "Montant à virer",
+    "reference": "Référence",
+    "referenceValue": "Commande-{{timestamp}}",
+    "copyReference": "Copier la référence",
+    "copied": "Copié !",
+    "transferNotice": "Votre commande sera traitée à réception des fonds. Cela peut prendre 1 à 2 jours ouvrables.",
+    "confirmAndFinalize": "Confirmer et Finaliser la Commande",
+    "holderName": "Nom du titulaire du compte",
+    "transactionRef": "Référence de la transaction",
+    "holderNameError": "Le nom est requis.",
+    "transactionRefError": "La référence est requise.",
+    "paypalTitle": "Se connecter à PayPal",
+    "paypalSub": "Veuillez vous connecter pour finaliser votre paiement.",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "loginAndPay": "Se Connecter et Payer",
+    "orderConfirmTitle": "Merci pour votre commande !",
+    "orderConfirmSub": "Votre commande a été confirmée avec succès.",
+    "orderNumber": "Numéro de commande",
+    "date": "Date",
+    "total": "Total",
+    "emailNotice": "Un e-mail de confirmation vous sera envoyé sous peu avec les détails de votre commande.",
+    "continueShopping": "Continuer mes achats"
+  },
+  "hero": {
+    "title": "LE STYLE QUI VOUS PARLE",
+    "subtitle": "Découvrez les dernières tendances et exprimez votre personnalité unique à travers nos collections exclusives.",
+    "button": "Explorer la collection"
+  },
+  "promo": {
+    "women": "Mode Femme",
+    "men": "Mode Homme",
+    "accessories": "Accessoires"
+  },
+  "home": {
+    "ourProducts": "Nos Produits",
+    "ourProductsSub": "Parcourez notre sélection soigneusement choisie pour trouver les pièces qui vous conviennent."
+  },
+  "dashboard": {
+    "title": "Mon Tableau de Bord",
+    "welcome": "Bienvenue, {{name}}",
+    "menu": {
+      "orders": "Mes Commandes",
+      "profile": "Mon Profil",
+      "backToShop": "Retour à la boutique",
+      "logout": "Déconnexion"
+    },
+    "orders": {
+      "title": "Historique des Commandes",
+      "noOrders": "Vous n'avez encore passé aucune commande.",
+      "orderId": "Commande n°",
+      "date": "Date",
+      "total": "Total",
+      "status": "Statut",
+      "items": "Articles",
+      "quantity": "Quantité"
+    },
+    "profile": {
+      "title": "Mon Profil",
+      "editingTitle": "Modifier mon profil",
+      "fullName": "Nom complet",
+      "email": "Adresse e-mail",
+      "avatarUrl": "URL de l'avatar",
+      "avatarUrlPlaceholder": "https://exemple.com/image.png",
+      "edit": "Modifier le profil",
+      "save": "Enregistrer les modifications",
+      "cancel": "Annuler"
+    },
+    "status": {
+      "Delivered": "Livrée",
+      "Shipped": "Expédiée",
+      "Processing": "En traitement",
+      "Cancelled": "Annulée"
+    }
+  },
+  "ownerDashboard": {
+    "title": "Tableau de Bord Admin",
+    "welcome": "Bienvenue, {{name}}",
+    "menu": {
+      "overview": "Aperçu",
+      "orders": "Commandes",
+      "products": "Produits",
+      "customers": "Clients",
+      "backToShop": "Retour à la boutique",
+      "logout": "Déconnexion"
+    },
+    "overview": {
+      "title": "Aperçu des Ventes",
+      "totalRevenue": "Revenu Total",
+      "totalOrders": "Commandes Totales",
+      "totalProducts": "Produits",
+      "totalCustomers": "Clients"
+    },
+    "orders": {
+      "title": "Gestion des Commandes",
+      "orderId": "ID Commande",
+      "customer": "Client",
+      "date": "Date",
+      "total": "Total",
+      "status": "Statut",
+      "noOrders": "Aucune commande à afficher."
+    },
+    "products": {
+      "title": "Gestion des Produits",
+      "addProduct": "Ajouter un Produit",
+      "product": "Produit",
+      "category": "Catégorie",
+      "price": "Prix",
+      "stock": "Stock",
+      "actions": "Actions",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "deleteModalTitle": "Confirmer la Suppression",
+      "deleteModalMessage": "Êtes-vous sûr de vouloir retirer \"{{name}}\" de la liste ? Le produit sera archivé et ne sera plus visible par les clients.",
+      "deleteModalConfirm": "Supprimer",
+      "deleteModalCancel": "Annuler"
+    },
+    "customers": {
+      "title": "Gestion des Clients",
+      "customer": "Client",
+      "email": "Email",
+      "role": "Rôle",
+      "noCustomers": "Aucun client à afficher."
+    },
+    "editModal": {
+      "editTitle": "Modifier le Produit",
+      "addTitle": "Ajouter un Produit",
+      "productName": "Nom du produit (FR)",
+      "productNameEn": "Nom du produit (EN)",
+      "price": "Prix (en EUR)",
+      "salePrice": "Prix promotionnel (en EUR, optionnel)",
+      "stock": "Quantité en stock",
+      "category": "Catégorie",
+      "description": "Description (FR)",
+      "descriptionEn": "Description (EN)",
+      "imageUrl": "URL de l'image",
+      "save": "Enregistrer",
+      "cancel": "Annuler"
+    }
+  },
+  "categories": {
+    "Hauts": "Hauts",
+    "Pantalons": "Pantalons",
+    "Robes": "Robes",
+    "Vestes": "Vestes",
+    "Chaussures": "Chaussures",
+    "Pulls": "Pulls",
+    "Chemises": "Chemises",
+    "Shorts": "Shorts",
+    "Jupes": "Jupes",
+    "Manteaux": "Manteaux",
+    "Costumes": "Costumes",
+    "Accessoires": "Accessoires",
+    "Mode Femme": "Mode Femme",
+    "Mode Homme": "Mode Homme",
+    "Toutes": "Toutes catégories"
+  },
+  "voice": {
+    "listening": "Cliquez sur le micro pour parler.",
+    "start_listening_label": "Démarrer l'écoute",
+    "error": {
+      "permissionDenied": "L'accès au microphone est refusé. Veuillez l'activer dans les paramètres de votre navigateur en cliquant sur l'icône de cadenas dans la barre d'adresse.",
+      "generic": "Une erreur est survenue. Veuillez réessayer.",
+      "unsupported": "Votre navigateur ne supporte pas la reconnaissance vocale."
+    },
+    "answers": {
+      "price": "Le prix de {{name}} est de {{price}}.",
+      "description": "Concernant {{name}} : {{description}}",
+      "stock": "{{name}} est en stock.",
+      "stock_out": "Désolé, {{name}} est actuellement en rupture de stock.",
+      "sale_status_on": "Oui, {{name}} est actuellement en promotion.",
+      "sale_status_off": "Non, {{name}} n'est pas en promotion pour le moment.",
+      "productNotFound": "Désolé, je n'ai pas trouvé de produit nommé {{name}}."
+    },
+    "apiError": "Désolé, j'ai du mal à comprendre. Pourriez-vous réessayer ?",
+    "apiKeyMissing": "La clé d'API pour l'assistant n'est pas configurée. Veuillez contacter le support technique."
+  }
+}
